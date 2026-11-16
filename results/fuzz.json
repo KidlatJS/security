@@ -4,30 +4,30 @@
     "kidlat": "2.4.0",
     "node": "v22.23.4",
     "os": "Linux 7.0.0-1019-azure x64",
-    "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
-    "date": "2026-11-09T12:53:47.325Z"
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "date": "2026-11-16T12:38:03.934Z"
   },
   "passed": true,
   "summary": {
-    "seed": 42604577139,
+    "seed": 43850588645,
     "minutes": 120,
-    "iterations": 33811004,
+    "iterations": 33700387,
     "regressions": 0,
-    "seconds": 7200.047,
-    "casesPerSecond": 4696,
+    "seconds": 7200.045,
+    "casesPerSecond": 4681,
     "failures": 0,
     "serverSurvived": true
   },
   "statusCounts": {
-    "200": 4978705,
-    "400": 24799044,
-    "404": 633417,
-    "405": 536363,
-    "413": 7,
-    "414": 85868,
-    "501": 349744,
-    "505": 468062,
-    "none": 1959794
+    "200": 4963096,
+    "400": 24719104,
+    "404": 630581,
+    "405": 535420,
+    "413": 3,
+    "414": 85554,
+    "501": 349398,
+    "505": 464316,
+    "none": 1952915
   },
   "failures": []
 }
