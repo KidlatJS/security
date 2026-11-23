@@ -2,32 +2,32 @@
   "suite": "fuzz",
   "environment": {
     "kidlat": "2.4.0",
-    "node": "v22.23.4",
-    "os": "Linux 7.0.0-1019-azure x64",
-    "cpu": "AMD EPYC 9V74 80-Core Processor",
-    "date": "2026-11-16T12:38:03.934Z"
+    "node": "v22.23.5",
+    "os": "Linux 7.0.0-1020-azure x64",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "date": "2026-11-23T13:47:43.849Z"
   },
   "passed": true,
   "summary": {
-    "seed": 43850588645,
+    "seed": 45168344229,
     "minutes": 120,
-    "iterations": 33700387,
+    "iterations": 32832869,
     "regressions": 0,
-    "seconds": 7200.045,
-    "casesPerSecond": 4681,
+    "seconds": 7200.049,
+    "casesPerSecond": 4560,
     "failures": 0,
     "serverSurvived": true
   },
   "statusCounts": {
-    "200": 4963096,
-    "400": 24719104,
-    "404": 630581,
-    "405": 535420,
-    "413": 3,
-    "414": 85554,
-    "501": 349398,
-    "505": 464316,
-    "none": 1952915
+    "200": 4835108,
+    "400": 24080216,
+    "404": 614939,
+    "405": 520840,
+    "413": 7,
+    "414": 83706,
+    "501": 340383,
+    "505": 454879,
+    "none": 1902791
   },
   "failures": []
 }
