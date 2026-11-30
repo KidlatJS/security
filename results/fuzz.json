@@ -4,30 +4,30 @@
     "kidlat": "2.4.0",
     "node": "v22.23.5",
     "os": "Linux 7.0.0-1020-azure x64",
-    "cpu": "AMD EPYC 7763 64-Core Processor",
-    "date": "2026-11-23T13:47:43.849Z"
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "date": "2026-11-30T14:55:56.313Z"
   },
   "passed": true,
   "summary": {
-    "seed": 45168344229,
+    "seed": 46423333305,
     "minutes": 120,
-    "iterations": 32832869,
+    "iterations": 34103783,
     "regressions": 0,
-    "seconds": 7200.049,
-    "casesPerSecond": 4560,
+    "seconds": 7200.05,
+    "casesPerSecond": 4737,
     "failures": 0,
     "serverSurvived": true
   },
   "statusCounts": {
-    "200": 4835108,
-    "400": 24080216,
-    "404": 614939,
-    "405": 520840,
-    "413": 7,
-    "414": 83706,
-    "501": 340383,
-    "505": 454879,
-    "none": 1902791
+    "200": 5023856,
+    "400": 25011507,
+    "404": 637008,
+    "405": 544010,
+    "413": 5,
+    "414": 86950,
+    "501": 355416,
+    "505": 470989,
+    "none": 1974042
   },
   "failures": []
 }
