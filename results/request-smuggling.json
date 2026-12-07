@@ -4,8 +4,8 @@
     "kidlat": "2.4.0",
     "node": "v22.23.5",
     "os": "Linux 7.0.0-1020-azure x64",
-    "cpu": "Intel(R) Xeon(R) 6973P-C",
-    "date": "2026-11-30T12:56:05.589Z"
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "date": "2026-12-07T12:40:45.524Z"
   },
   "passed": true,
   "summary": {
