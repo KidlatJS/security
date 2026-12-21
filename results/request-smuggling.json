@@ -2,10 +2,10 @@
   "suite": "request-smuggling",
   "environment": {
     "kidlat": "2.4.0",
-    "node": "v22.23.5",
-    "os": "Linux 7.0.0-1020-azure x64",
-    "cpu": "AMD EPYC 9V45 96-Core Processor",
-    "date": "2026-12-14T18:31:30.259Z"
+    "node": "v22.24.0",
+    "os": "Linux 7.0.0-1024-azure x64",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "date": "2026-12-21T10:04:47.410Z"
   },
   "passed": true,
   "summary": {

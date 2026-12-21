@@ -6,11 +6,11 @@ Results of every suite in this repository, run against the published `kidlat` np
 
 ## Summary
 
-Last run: **2026-12-14** · Kidlat **2.4.0** · Node v22.23.5 · Linux 7.0.0-1020-azure x64 · [workflow run](https://github.com/KidlatJS/security/actions/runs/49361165416)
+Last run: **2026-12-21** · Kidlat **2.4.0** · Node v22.24.0 · Linux 7.0.0-1024-azure x64 · [workflow run](https://github.com/KidlatJS/security/actions/runs/50776327025)
 
 | Suite | Result | Key numbers |
 |---|---|---|
-| [Fuzzing](fuzz/README.md#latest-run) | ✅ pass | 120 min, 33,743,433 cases (seed `49361165416`), 0 failures |
+| [Fuzzing](fuzz/README.md#latest-run) | ✅ pass | 120 min, 32,839,754 cases (seed `50776327025`), 0 failures |
 | [Smuggling (direct)](request-smuggling/README.md#latest-run) | ✅ pass | 39/39 probes safe |
 | [Smuggling (via nginx)](request-smuggling/README.md#latest-run) | ✅ pass | 39/39 probes safe |
 | [Soak](soak/README.md#latest-run) | ✅ pass | 0.5 min, 316,010 req (10,534/s), 0 errors, RSS +0 MB |
@@ -20,31 +20,31 @@ Last run: **2026-12-14** · Kidlat **2.4.0** · Node v22.23.5 · Linux 7.0.0-102
 
 Black-box mutation fuzzing of the HTTP/1.1 parser over raw TCP for 120 minutes. Passes if the server never crashes and every response is well-formed. [Method](fuzz/README.md)
 
-**✅ pass** · 2026-12-14 20:31 UTC · [workflow run](https://github.com/KidlatJS/security/actions/runs/49361165416)
+**✅ pass** · 2026-12-21 12:04 UTC · [workflow run](https://github.com/KidlatJS/security/actions/runs/50776327025)
 
 | Kidlat | Node | OS | CPU |
 |---|---|---|---|
-| 2.4.0 | v22.23.5 | Linux 7.0.0-1020-azure x64 | Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz |
+| 2.4.0 | v22.24.0 | Linux 7.0.0-1024-azure x64 | AMD EPYC 7763 64-Core Processor |
 
 | Seed | Minutes | Cases | Cases/s | Regressions replayed | Failures | Server survived |
 |---|---|---|---|---|---|---|
-| `49361165416` | 120 | 33,743,433 | 4,687 | 0 | 0 | yes |
+| `50776327025` | 120 | 32,839,754 | 4,561 | 0 | 0 | yes |
 
-Reproduce: `FUZZ_SEED=49361165416 FUZZ_ITERATIONS=33743433 npm run fuzz`
+Reproduce: `FUZZ_SEED=50776327025 FUZZ_ITERATIONS=32839754 npm run fuzz`
 
 **Responses by status**
 
 | Status | Count |
 |---|---|
-| 400 | 24,746,413 |
-| 200 | 4,969,260 |
-| none | 1,956,442 |
-| 404 | 631,710 |
-| 405 | 537,562 |
-| 505 | 466,461 |
-| 501 | 349,769 |
-| 414 | 85,812 |
-| 413 | 4 |
+| 400 | 24,080,355 |
+| 200 | 4,841,971 |
+| none | 1,900,715 |
+| 404 | 615,283 |
+| 405 | 523,223 |
+| 505 | 453,420 |
+| 501 | 341,338 |
+| 414 | 83,446 |
+| 413 | 3 |
 
 No failures.
 
@@ -56,11 +56,11 @@ Raw data: [results/fuzz.json](results/fuzz.json)
 
 ### Smuggling (direct)
 
-**✅ pass** · 2026-12-14 18:31 UTC · [workflow run](https://github.com/KidlatJS/security/actions/runs/49361165416)
+**✅ pass** · 2026-12-21 10:04 UTC · [workflow run](https://github.com/KidlatJS/security/actions/runs/50776327025)
 
 | Kidlat | Node | OS | CPU |
 |---|---|---|---|
-| 2.4.0 | v22.23.5 | Linux 7.0.0-1020-azure x64 | AMD EPYC 9V45 96-Core Processor |
+| 2.4.0 | v22.24.0 | Linux 7.0.0-1024-azure x64 | INTEL(R) XEON(R) PLATINUM 8573C |
 
 39/39 probes safe (direct).
 
@@ -110,11 +110,11 @@ Raw data: [results/request-smuggling.json](results/request-smuggling.json)
 
 ### Smuggling (via nginx)
 
-**✅ pass** · 2026-12-14 18:31 UTC · [workflow run](https://github.com/KidlatJS/security/actions/runs/49361165416)
+**✅ pass** · 2026-12-21 10:04 UTC · [workflow run](https://github.com/KidlatJS/security/actions/runs/50776327025)
 
 | Kidlat | Node | OS | CPU |
 |---|---|---|---|
-| 2.4.0 | v22.23.5 | Linux 7.0.0-1020-azure x64 | AMD EPYC 9V45 96-Core Processor |
+| 2.4.0 | v22.24.0 | Linux 7.0.0-1024-azure x64 | INTEL(R) XEON(R) PLATINUM 8573C |
 
 39/39 probes safe (via 127.0.0.1:8080).
 
@@ -166,7 +166,7 @@ Raw data: [results/request-smuggling-nginx.json](results/request-smuggling-nginx
 
 One hour of keep-alive load on 50 connections. Passes with zero errors and under 64 MB memory growth after warmup. [Method](soak/README.md)
 
-**✅ pass** · 2026-10-17 16:05 UTC · [workflow run](https://github.com/KidlatJS/security/actions/runs/49361165416)
+**✅ pass** · 2026-10-17 16:05 UTC · [workflow run](https://github.com/KidlatJS/security/actions/runs/50776327025)
 
 | Kidlat | Node | OS | CPU |
 |---|---|---|---|
@@ -201,11 +201,11 @@ Raw data: [results/soak.json](results/soak.json)
 
 testssl.sh 3.2 against Kidlat serving a root → intermediate → leaf chain. Passes with grade A or better and no HIGH/CRITICAL findings. [Method](tls/README.md)
 
-**✅ pass** · 2026-12-14 18:32 UTC · [workflow run](https://github.com/KidlatJS/security/actions/runs/49361165416)
+**✅ pass** · 2026-12-21 10:05 UTC · [workflow run](https://github.com/KidlatJS/security/actions/runs/50776327025)
 
 | Kidlat | Node | OS | CPU |
 |---|---|---|---|
-| 2.4.0 | v22.23.5 | Linux 7.0.0-1020-azure x64 | AMD EPYC 9V45 96-Core Processor |
+| 2.4.0 | v22.24.0 | Linux 7.0.0-1024-azure x64 | INTEL(R) XEON(R) PLATINUM 8573C |
 
 | Scanner | Grade | Minimum | HIGH/CRITICAL | MEDIUM |
 |---|---|---|---|---|
