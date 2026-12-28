@@ -7,11 +7,11 @@ The results below, each suite README and [SECURITY.md](SECURITY.md) are updated 
 ## Latest results
 
 <!-- results:start -->
-Last run: **2026-12-21** · Kidlat **2.4.0** · Node v22.24.0 · Linux 7.0.0-1024-azure x64 · [workflow run](https://github.com/KidlatJS/security/actions/runs/50776327025)
+Last run: **2026-12-28** · Kidlat **2.4.0** · Node v22.24.0 · Linux 7.0.0-1021-aws x64 · [workflow run](https://github.com/KidlatJS/security/actions/runs/52279433221)
 
 | Suite | Result | Key numbers |
 |---|---|---|
-| [Fuzzing](fuzz/README.md#latest-run) | ✅ pass | 120 min, 32,839,754 cases (seed `50776327025`), 0 failures |
+| [Fuzzing](fuzz/README.md#latest-run) | ✅ pass | 120 min, 34,201,938 cases (seed `52279433221`), 0 failures |
 | [Smuggling (direct)](request-smuggling/README.md#latest-run) | ✅ pass | 39/39 probes safe |
 | [Smuggling (via nginx)](request-smuggling/README.md#latest-run) | ✅ pass | 39/39 probes safe |
 | [Soak](soak/README.md#latest-run) | ✅ pass | 0.5 min, 316,010 req (10,534/s), 0 errors, RSS +0 MB |

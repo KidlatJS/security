@@ -3,31 +3,31 @@
   "environment": {
     "kidlat": "2.4.0",
     "node": "v22.24.0",
-    "os": "Linux 7.0.0-1024-azure x64",
-    "cpu": "AMD EPYC 7763 64-Core Processor",
-    "date": "2026-12-21T12:04:37.714Z"
+    "os": "Linux 7.0.0-1021-aws x64",
+    "cpu": "Intel(R) Xeon(R) 6975P-C",
+    "date": "2026-12-28T12:51:05.695Z"
   },
   "passed": true,
   "summary": {
-    "seed": 50776327025,
+    "seed": 52279433221,
     "minutes": 120,
-    "iterations": 32839754,
+    "iterations": 34201938,
     "regressions": 0,
-    "seconds": 7200.047,
-    "casesPerSecond": 4561,
+    "seconds": 7200.05,
+    "casesPerSecond": 4750,
     "failures": 0,
     "serverSurvived": true
   },
   "statusCounts": {
-    "200": 4841971,
-    "400": 24080355,
-    "404": 615283,
-    "405": 523223,
-    "413": 3,
-    "414": 83446,
-    "501": 341338,
-    "505": 453420,
-    "none": 1900715
+    "200": 5036125,
+    "400": 25086260,
+    "404": 640531,
+    "405": 542613,
+    "413": 7,
+    "414": 86865,
+    "501": 353741,
+    "505": 473458,
+    "none": 1982338
   },
   "failures": []
 }
